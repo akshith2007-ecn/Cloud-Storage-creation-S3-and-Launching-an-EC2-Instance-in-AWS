@@ -53,34 +53,17 @@ Snap Shots:
 
 Snap Shot 1: Simple Storage Service (S3)
  
+<img width="1847" height="992" alt="Screenshot 2026-10-23 141003" src="https://github.com/user-attachments/assets/9bc7af76-35be-4788-85f9-b81037618155" />
+
 
 Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
 
 
+<img width="1852" height="977" alt="Screenshot 2026-10-23 140637" src="https://github.com/user-attachments/assets/543023be-830b-456f-bb95-cbcaf73c4ea7" />
 
+<img width="1853" height="973" alt="Screenshot 2026-10-23 140946" src="https://github.com/user-attachments/assets/bfb031d3-b1be-4db9-bce2-19259bc3e615" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="1853" height="980" alt="Screenshot 2026-10-23 135921" src="https://github.com/user-attachments/assets/1eed9ad6-8105-473b-aed4-a86047646b02" />
 
 Result:
 Thus, a Simple Storage Service (S3) and EC2 (Elastic Compute Cloud) - instance has been successfully created and launched in AWS
