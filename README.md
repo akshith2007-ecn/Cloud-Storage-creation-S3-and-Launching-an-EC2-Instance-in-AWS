@@ -5,7 +5,7 @@ To create a Simple Storage Service (S3) in AWS and to launch an EC2 instance in 
 Procedure
 a)	Steps to Create a first S3 Bucket:
 Step 1: Sign in to the AWS Management Console
-Go to https://console.aws.amazon.com/s3.
+Go to https://console.aws.amazon.com/s3
 Step 2: Open the S3 Service
 In the console, type S3 in the search bar and select S3 to open the service dashboard.
 Step 3: Create Bucket
@@ -49,16 +49,20 @@ d)	Steps to Clean Up (Terminate the Instance)
 
 
 Snap Shots:
+
+
  
 
-Snap Shot 1: Simple Storage Service (S3)
+Snap Shot 1: Simple Storage Service (S3) :-  <img width="1839" height="963" alt="Screenshot 2026-11-02 152924" src="https://github.com/user-attachments/assets/a6e0ce88-4221-4709-8dbe-8051d7a9bf87" />
+
  
 
-Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
+Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance  
 
 
+<img width="1839" height="967" alt="Screenshot 2026-11-02 154625" src="https://github.com/user-attachments/assets/d9584ad0-6c83-4d9c-bee1-09cc998325bf" />
 
-
+<img width="1839" height="964" alt="Screenshot 2026-11-02 155206" src="https://github.com/user-attachments/assets/5d76fb46-8c7a-49c4-9561-0b382dd606c5" />
 
 
 
